@@ -1,3 +1,5 @@
 *.code-workspace
 .vscode
 server/node_modules/
+# local Wi-Fi credentials (copy from configuration.example.h)
+esp/src/configuration.h

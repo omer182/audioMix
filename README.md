@@ -34,3 +34,7 @@ The ESP32 should be programmed to send commands in a specific format to the serv
 npm i
 npm start
 ```
+
+## Wi-Fi configuration
+
+Copy `esp/src/configuration.example.h` to `esp/src/configuration.h` and fill in your Wi-Fi name, password and the IP of the PC running the server. `configuration.h` is gitignored, so your credentials stay on your machine.
