@@ -1,6 +1,6 @@
 # ESP32 Windows Audio Mixer Control via UDP
 
-[![Ko-fi](https://img.shields.io/badge/Ko--fi-Support%20me-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/omer182)
+[![Ko-fi](https://img.shields.io/badge/Ko--fi-Support%20me-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/riothefirst)
 
 This project connects an ESP32 to a UDP server on a backend, allowing for remote control of the audio mixer on a Windows machine. The ESP32 can send commands to adjust the system and application volumes, toggle between audio devices, mute/unmute specific devices, and set default devices. The backend server uses Node.js to receive and execute these commands on the Windows machine using SoundVolumeView.
 
